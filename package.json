@@ -22,6 +22,6 @@
   },
   "homepage": "https://github.com/voidgraphics/vue-component-uuid#readme",
   "dependencies": {
-    "uuid": "^3.4.0"
+    "uuid": "^14.0.0"
   }
 }
